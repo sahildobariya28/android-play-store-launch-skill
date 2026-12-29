@@ -5,6 +5,14 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- One-command install: `npx skills add sahildobariya28/android-play-store-launch-skill --skill android-play-store-launch -g -y`
+  installs into Claude Code, Codex, Cursor, and other detected agents
+- `scripts/install.sh` and `scripts/install.ps1` one-command installers for
+  users without Node.js, with `--agent` and `--project` options
+- README installation section rewritten around the single command
+
 ## [1.0.0] - 2026-12-29
 
 ### Added
