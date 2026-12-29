@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1600" height="760" fill="#0B1026"/>
+<circle cx="1520" cy="-60" r="260" fill="#3DDC84" opacity="0.10"/>
+<circle cx="60" cy="800" r="220" fill="#3DDC84" opacity="0.08"/>
+<text x="800" y="84" font-size="46" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">What the skill teaches your agent</text>
+<rect x="56" y="140" width="354" height="274" rx="26" fill="#141C3A" stroke="#34446E" stroke-width="2"/>
+<rect x="56" y="140" width="10" height="274" rx="5" fill="#3DDC84"/>
+<text x="90" y="202" font-size="31" fill="#FFFFFF" font-weight="700" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">App readiness</text>
+<text x="90" y="250" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">Release build config,</text>
+<text x="90" y="284" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">R8/ProGuard, versioning,</text>
+<text x="90" y="318" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">target SDK, app bundle</text>
+<text x="90" y="352" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">(AAB)</text>
+<rect x="434" y="140" width="354" height="274" rx="26" fill="#141C3A" stroke="#34446E" stroke-width="2"/>
+<rect x="434" y="140" width="10" height="274" rx="5" fill="#3DDC84"/>
+<text x="468" y="202" font-size="31" fill="#FFFFFF" font-weight="700" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">Signing</text>
+<text x="468" y="250" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">Upload key vs app signing</text>
+<text x="468" y="284" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">key, Play App Signing,</text>
+<text x="468" y="318" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">keystore safety</text>
+<rect x="812" y="140" width="354" height="274" rx="26" fill="#141C3A" stroke="#34446E" stroke-width="2"/>
+<rect x="812" y="140" width="10" height="274" rx="5" fill="#3DDC84"/>
+<text x="846" y="202" font-size="31" fill="#FFFFFF" font-weight="700" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">Testing tracks</text>
+<text x="846" y="250" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">Internal, closed, open,</text>
+<text x="846" y="284" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">production — tester rules</text>
+<text x="846" y="318" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">and staged rollout</text>
+<rect x="1190" y="140" width="354" height="274" rx="26" fill="#141C3A" stroke="#34446E" stroke-width="2"/>
+<rect x="1190" y="140" width="10" height="274" rx="5" fill="#3DDC84"/>
+<text x="1224" y="202" font-size="31" fill="#FFFFFF" font-weight="700" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">Store listing</text>
+<text x="1224" y="250" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">Title, descriptions,</text>
+<text x="1224" y="284" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">screenshots, feature</text>
+<text x="1224" y="318" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">graphic, ASO basics</text>
+<rect x="56" y="438" width="354" height="274" rx="26" fill="#141C3A" stroke="#34446E" stroke-width="2"/>
+<rect x="56" y="438" width="10" height="274" rx="5" fill="#3DDC84"/>
+<text x="90" y="500" font-size="31" fill="#FFFFFF" font-weight="700" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">Policy &amp;</text>
+<text x="90" y="540" font-size="31" fill="#FFFFFF" font-weight="700" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">compliance</text>
+<text x="90" y="588" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">Data safety, privacy policy,</text>
+<text x="90" y="622" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">permissions, ads and IAP</text>
+<text x="90" y="656" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">declarations</text>
+<rect x="434" y="438" width="354" height="274" rx="26" fill="#141C3A" stroke="#34446E" stroke-width="2"/>
+<rect x="434" y="438" width="10" height="274" rx="5" fill="#3DDC84"/>
+<text x="468" y="500" font-size="31" fill="#FFFFFF" font-weight="700" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">Backend pairing</text>
+<text x="468" y="548" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">Ktor / Spring Boot APIs,</text>
+<text x="468" y="582" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">auth, account deletion,</text>
+<text x="468" y="616" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">production config</text>
+<rect x="812" y="438" width="354" height="274" rx="26" fill="#141C3A" stroke="#34446E" stroke-width="2"/>
+<rect x="812" y="438" width="10" height="274" rx="5" fill="#3DDC84"/>
+<text x="846" y="500" font-size="31" fill="#FFFFFF" font-weight="700" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">Release ops</text>
+<text x="846" y="548" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">Release notes, rollout %,</text>
+<text x="846" y="582" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">halt and rollback, crash</text>
+<text x="846" y="616" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">and ANR monitoring</text>
+<rect x="1190" y="438" width="354" height="274" rx="26" fill="#141C3A" stroke="#34446E" stroke-width="2"/>
+<rect x="1190" y="438" width="10" height="274" rx="5" fill="#3DDC84"/>
+<text x="1224" y="500" font-size="31" fill="#FFFFFF" font-weight="700" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">Rejection fixes</text>
+<text x="1224" y="548" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">Map the rejection email to</text>
+<text x="1224" y="582" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">the root cause, fix it,</text>
+<text x="1224" y="616" font-size="24" fill="#B7C9D6" font-weight="400" text-anchor="start" font-family="Segoe UI, Helvetica, Arial, sans-serif">resubmit with notes</text>
+</svg>
