@@ -15,6 +15,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Visual README: workflow diagram, coverage cards, and one-command install
   graphic (`assets/workflow.svg`, `assets/what-it-covers.svg`,
   `assets/install.svg`), plus a testing-tracks diagram in the reference guide
+- Project logo (`assets/logo.svg`): play button with orbit ring and approval
+  check, shown at the top of the README
 
 ## [1.0.0] - 2026-12-29
 
