@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1600" height="700" fill="#0B1026"/>
+<circle cx="1520" cy="-60" r="260" fill="#3DDC84" opacity="0.10"/>
+<circle cx="60" cy="740" r="220" fill="#3DDC84" opacity="0.08"/>
+<text x="800" y="84" font-size="46" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">Testing tracks, in the right order</text>
+<text x="800" y="132" font-size="27" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">One track at a time. Skipping a step usually costs more time than it saves.</text>
+<rect x="64" y="356" width="347" height="280" rx="26" fill="#141C3A" stroke="#34446E" stroke-width="2"/>
+<text x="237" y="418" font-size="32" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">INTERNAL</text>
+<text x="237" y="464" font-size="24" fill="#B7C9D6" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">Up to 100 testers</text>
+<text x="237" y="514" font-size="23" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">Smoke-test the exact</text>
+<text x="237" y="546" font-size="23" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">release bundle, fast.</text>
+<rect x="439" y="312" width="347" height="324" rx="26" fill="#141C3A" stroke="#34446E" stroke-width="2"/>
+<text x="612" y="374" font-size="32" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">CLOSED</text>
+<text x="612" y="420" font-size="24" fill="#B7C9D6" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">Invited testers</text>
+<text x="612" y="470" font-size="23" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">Real feedback. Required</text>
+<text x="612" y="502" font-size="23" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">before production for many</text>
+<text x="612" y="534" font-size="23" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">new personal accounts.</text>
+<rect x="814" y="268" width="347" height="368" rx="26" fill="#141C3A" stroke="#34446E" stroke-width="2"/>
+<text x="987" y="330" font-size="32" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">OPEN</text>
+<text x="987" y="376" font-size="24" fill="#B7C9D6" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">Anyone with the link</text>
+<text x="987" y="426" font-size="23" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">Public beta with a</text>
+<text x="987" y="458" font-size="23" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">visible store listing.</text>
+<rect x="1189" y="224" width="347" height="412" rx="26" fill="#102A26" stroke="#3DDC84" stroke-width="3"/>
+<text x="1362" y="286" font-size="32" fill="#3DDC84" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">PRODUCTION</text>
+<text x="1362" y="332" font-size="24" fill="#B7C9D6" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">Everyone</text>
+<text x="1362" y="382" font-size="23" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">Staged rollout:</text>
+<text x="1362" y="414" font-size="23" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">10% &gt; 25% &gt; 50% &gt; 100%</text>
+</svg>
