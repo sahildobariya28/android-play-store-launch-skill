@@ -1,0 +1,14 @@
+# Secrets — never commit these
+*.jks
+*.keystore
+keystore.properties
+local.properties
+*.p12
+service-account*.json
+.env
+
+# Build / OS noise
+build/
+.DS_Store
+.idea/
+*.iml
