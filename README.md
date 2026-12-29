@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Android Play Store Launch Skill" width="100%">
+  <img src="assets/logo.svg" alt="Android Play Store Launch Skill logo" width="160">
 </p>
 
 <h1 align="center">Android Play Store Launch Skill</h1>
