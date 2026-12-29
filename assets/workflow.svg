@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1600" height="520" fill="#0B1026"/>
+<circle cx="1520" cy="-60" r="260" fill="#3DDC84" opacity="0.10"/>
+<circle cx="60" cy="560" r="220" fill="#3DDC84" opacity="0.08"/>
+<text x="800" y="84" font-size="46" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">From code to Google Play — one workflow</text>
+<text x="800" y="132" font-size="27" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">Your AI agent follows every stage, in order. No skipped steps, no release-day surprises.</text>
+<rect x="56" y="196" width="197" height="250" rx="26" fill="#102A26" stroke="#34446E" stroke-width="2"/>
+<circle cx="154" cy="256" r="34" fill="#3DDC84"/>
+<text x="154" y="269" font-size="36" fill="#0B1026" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">1</text>
+<text x="154" y="336" font-size="27" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">BUILD</text>
+<text x="154" y="380" font-size="21" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">Release AAB</text>
+<text x="154" y="410" font-size="21" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">R8 · versioning</text>
+<polygon points="255,310 255,332 271,321" fill="#3DDC84"/>
+<rect x="271" y="196" width="197" height="250" rx="26" fill="#141C3A" stroke="#34446E" stroke-width="2"/>
+<circle cx="369" cy="256" r="34" fill="#3DDC84"/>
+<text x="369" y="269" font-size="36" fill="#0B1026" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">2</text>
+<text x="369" y="336" font-size="27" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">SIGN</text>
+<text x="369" y="380" font-size="21" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">Upload key</text>
+<text x="369" y="410" font-size="21" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">Play App Signing</text>
+<polygon points="470,310 470,332 486,321" fill="#3DDC84"/>
+<rect x="486" y="196" width="197" height="250" rx="26" fill="#141C3A" stroke="#34446E" stroke-width="2"/>
+<circle cx="584" cy="256" r="34" fill="#3DDC84"/>
+<text x="584" y="269" font-size="36" fill="#0B1026" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">3</text>
+<text x="584" y="336" font-size="27" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">TEST</text>
+<text x="584" y="380" font-size="21" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">Internal &gt; closed</text>
+<text x="584" y="410" font-size="21" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">&gt; production</text>
+<polygon points="685,310 685,332 701,321" fill="#3DDC84"/>
+<rect x="701" y="196" width="197" height="250" rx="26" fill="#141C3A" stroke="#34446E" stroke-width="2"/>
+<circle cx="799" cy="256" r="34" fill="#3DDC84"/>
+<text x="799" y="269" font-size="36" fill="#0B1026" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">4</text>
+<text x="799" y="336" font-size="27" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">LIST</text>
+<text x="799" y="380" font-size="21" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">Store listing</text>
+<text x="799" y="410" font-size="21" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">screenshots · ASO</text>
+<polygon points="900,310 900,332 916,321" fill="#3DDC84"/>
+<rect x="916" y="196" width="197" height="250" rx="26" fill="#141C3A" stroke="#34446E" stroke-width="2"/>
+<circle cx="1014" cy="256" r="34" fill="#3DDC84"/>
+<text x="1014" y="269" font-size="36" fill="#0B1026" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">5</text>
+<text x="1014" y="336" font-size="27" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">COMPLY</text>
+<text x="1014" y="380" font-size="21" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">Data safety</text>
+<text x="1014" y="410" font-size="21" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">privacy · policy</text>
+<polygon points="1115,310 1115,332 1131,321" fill="#3DDC84"/>
+<rect x="1131" y="196" width="197" height="250" rx="26" fill="#141C3A" stroke="#34446E" stroke-width="2"/>
+<circle cx="1229" cy="256" r="34" fill="#3DDC84"/>
+<text x="1229" y="269" font-size="36" fill="#0B1026" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">6</text>
+<text x="1229" y="336" font-size="27" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">RELEASE</text>
+<text x="1229" y="380" font-size="21" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">Staged rollout</text>
+<text x="1229" y="410" font-size="21" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">release notes</text>
+<polygon points="1330,310 1330,332 1346,321" fill="#3DDC84"/>
+<rect x="1346" y="196" width="197" height="250" rx="26" fill="#102A26" stroke="#34446E" stroke-width="2"/>
+<circle cx="1444" cy="256" r="34" fill="#3DDC84"/>
+<text x="1444" y="269" font-size="36" fill="#0B1026" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">7</text>
+<text x="1444" y="336" font-size="27" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">MONITOR</text>
+<text x="1444" y="380" font-size="21" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">Crashes · ANRs</text>
+<text x="1444" y="410" font-size="21" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">reviews</text>
+</svg>
