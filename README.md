@@ -24,19 +24,15 @@ release build.
 This skill closes that gap. It teaches your AI coding assistant the full
 shipping workflow an indie Android / KMP developer actually follows:
 
-**build → sign → test → list → comply → release → monitor**
+<p align="center">
+  <img src="assets/workflow.svg" alt="Workflow: 1 Build (release AAB, R8, versioning), 2 Sign (upload key, Play App Signing), 3 Test (internal, closed, production), 4 List (store listing, screenshots, ASO), 5 Comply (Data safety, privacy, policy), 6 Release (staged rollout, release notes), 7 Monitor (crashes, ANRs, reviews)" width="100%">
+</p>
 
 ## ✨ What it covers
 
-| Area | What the agent learns |
-|---|---|
-| 🏗️ **App readiness** | Release build config, R8/ProGuard, versioning, target SDK, app bundle (AAB) |
-| 🔐 **Signing** | Upload key vs. app signing key, Play App Signing, keystore safety |
-| 🧪 **Testing tracks** | Internal → closed → open → production, tester requirements, staged rollout |
-| 📝 **Store listing** | Title, short/full description, screenshots, feature graphic, ASO basics |
-| 🛡️ **Policy & compliance** | Data safety, privacy policy, permissions, target audience, ads & IAP declarations |
-| 🌐 **Backend pairing** | Ktor / Spring Boot APIs, auth, account deletion, production config |
-| 🚀 **Release ops** | Release notes, rollout %, halt/rollback, crash & ANR monitoring, review replies |
+<p align="center">
+  <img src="assets/what-it-covers.svg" alt="What the skill teaches your agent: app readiness, signing, testing tracks, store listing, policy and compliance, backend pairing, release ops, and rejection fixes" width="100%">
+</p>
 
 Built for **Android, Kotlin Multiplatform (KMP), and Compose Multiplatform
 (CMP)** projects, with backend notes for **Ktor** and **Spring Boot**.
@@ -46,6 +42,10 @@ Built for **Android, Kotlin Multiplatform (KMP), and Compose Multiplatform
 This repo follows the open **Agent Skills** format (`SKILL.md` + references),
 so it works with Claude Code, Codex, Cursor, Gemini CLI, Copilot, and other
 skill-aware agents. **One command installs it everywhere:**
+
+<p align="center">
+  <img src="assets/install.svg" alt="Install in one command for every coding agent: npx skills add sahildobariya28/android-play-store-launch-skill --skill android-play-store-launch -g -y — works with Claude Code, Codex, Cursor, Gemini CLI, Copilot and more" width="100%">
+</p>
 
 ### ⚡ One command (recommended)
 
