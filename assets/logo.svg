@@ -20,7 +20,7 @@
   <!-- rocket body -->
   <path d="M512 196 C586 300 612 430 596 560 C588 626 570 676 548 712 L476 712 C454 676 436 626 428 560 C412 430 438 300 512 196z" fill="#191E5A"/>
   <!-- play icon -->
-  <path d="M472 400 L472 548 L600 474z" fill="#3DDC84" stroke="#3DDC84" stroke-width="18" stroke-linejoin="round"/>
+  <path d="M486 426 L486 522 L570 474z" fill="#3DDC84" stroke="#3DDC84" stroke-width="14" stroke-linejoin="round"/>
   <!-- exhaust -->
   <path d="M478 736 L546 736 C556 806 590 852 646 884 C600 916 556 900 512 900 C468 900 424 916 378 884 C434 852 468 806 478 736z" fill="#2AA5A8"/>
   <!-- smoke clouds -->
