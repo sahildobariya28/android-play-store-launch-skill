@@ -22,4 +22,42 @@
 <rect x="1247" y="394" width="158" height="66" rx="33" fill="#141C3A" stroke="#3DDC84" stroke-width="2"/>
 <text x="1326" y="438" font-size="28" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">+ more</text>
 <text x="800" y="518" font-size="26" fill="#B7C9D6" font-weight="400" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">Detected automatically. No Node? A curl / PowerShell one-liner is in the README.</text>
+<g id="logo-mark" transform="translate(28,22) scale(0.09375)">
+<rect width="1024" height="1024" rx="190" fill="#191E5A"/>
+  <!-- stars -->
+  <g fill="#CDEECF">
+    <path d="M232 168 l7 20 20 7 -20 7 -7 20 -7 -20 -20 -7 20 -7z"/>
+    <path d="M822 330 l6 17 17 6 -17 6 -6 17 -6 -17 -17 -6 17 -6z"/>
+    <path d="M140 780 l7 20 20 7 -20 7 -7 20 -7 -20 -20 -7 20 -7z"/>
+  </g>
+  <g fill="#2AA5A8">
+    <path d="M150 360 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5z"/>
+    <path d="M880 560 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5z"/>
+    <path d="M852 790 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5z"/>
+    <path d="M690 140 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4z"/>
+  </g>
+  <!-- moon -->
+  <circle cx="512" cy="468" r="332" fill="#CDEECF"/>
+  <!-- rocket fins -->
+  <path d="M440 540 C384 606 362 676 370 748 L462 688 C448 640 440 590 440 540z" fill="#191E5A"/>
+  <path d="M584 540 C640 606 662 676 654 748 L562 688 C576 640 584 590 584 540z" fill="#191E5A"/>
+  <!-- rocket body -->
+  <path d="M512 196 C586 300 612 430 596 560 C588 626 570 676 548 712 L476 712 C454 676 436 626 428 560 C412 430 438 300 512 196z" fill="#191E5A"/>
+  <!-- play icon -->
+  <path d="M488 436 L488 512 L554 474z" fill="#3DDC84" stroke="#3DDC84" stroke-width="12" stroke-linejoin="round"/>
+  <!-- exhaust -->
+  <path d="M478 736 L546 736 C556 806 590 852 646 884 C600 916 556 900 512 900 C468 900 424 916 378 884 C434 852 468 806 478 736z" fill="#2AA5A8"/>
+  <!-- smoke clouds -->
+  <g fill="#2AA5A8">
+    <circle cx="250" cy="836" r="66"/>
+    <circle cx="336" cy="806" r="78"/>
+    <circle cx="420" cy="846" r="62"/>
+    <circle cx="604" cy="846" r="62"/>
+    <circle cx="688" cy="806" r="78"/>
+    <circle cx="774" cy="836" r="66"/>
+    <circle cx="420" cy="920" r="60"/>
+    <circle cx="512" cy="936" r="66"/>
+    <circle cx="604" cy="920" r="60"/>
+  </g>
+</g>
 </svg>
