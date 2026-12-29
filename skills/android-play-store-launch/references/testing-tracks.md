@@ -1,5 +1,7 @@
 # Testing tracks
 
+![Testing tracks in order: internal (up to 100 testers), closed (invited testers), open (anyone with the link), production (everyone, staged rollout 10% to 100%)](../../../assets/testing-tracks.svg)
+
 Play Console tracks, in the order most apps should use them:
 
 | Track | Audience | Purpose |
