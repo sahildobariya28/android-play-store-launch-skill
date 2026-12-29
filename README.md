@@ -121,7 +121,17 @@ Google rejected my app for the Data safety section. Help me fix the declaration.
 Prepare a staged rollout plan and release notes for version 1.4.0.
 ```
 
-More worked examples: [`examples/prompts.md`](examples/prompts.md)
+```text
+Roast my Play Store listing like a brutally honest ASO expert, then fix it.
+```
+
+```text
+Bhai, mera app reject ho gaya hai. Simple Hinglish mein batao galti kya
+hai aur fix kya karna hai — Play Console mein kahan click karna hai wo bhi.
+```
+
+More worked examples — panic mode, tester recruitment, screenshot planning,
+the 3-prompt launch chain: [`examples/prompts.md`](examples/prompts.md)
 
 ## 🗂️ Repository structure
 
