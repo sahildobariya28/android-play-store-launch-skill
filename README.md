@@ -44,33 +44,57 @@ Built for **Android, Kotlin Multiplatform (KMP), and Compose Multiplatform
 ## 📦 Installation
 
 This repo follows the open **Agent Skills** format (`SKILL.md` + references),
-so it works with Claude Code, Codex, Cursor, and other skill-aware agents.
+so it works with Claude Code, Codex, Cursor, Gemini CLI, Copilot, and other
+skill-aware agents. **One command installs it everywhere:**
 
-### Claude Code
-
-```bash
-# Personal (available in every project)
-git clone https://github.com/sahildobariya28/android-play-store-launch-skill.git /tmp/launch-skill
-mkdir -p ~/.claude/skills
-cp -r /tmp/launch-skill/skills/android-play-store-launch ~/.claude/skills/
-
-# Or project-level
-mkdir -p .claude/skills
-cp -r /tmp/launch-skill/skills/android-play-store-launch .claude/skills/
-```
-
-### Codex
+### ⚡ One command (recommended)
 
 ```bash
-git clone https://github.com/sahildobariya28/android-play-store-launch-skill.git /tmp/launch-skill
-mkdir -p ~/.codex/skills
-cp -r /tmp/launch-skill/skills/android-play-store-launch ~/.codex/skills/
+npx skills add sahildobariya28/android-play-store-launch-skill --skill android-play-store-launch -g -y
 ```
 
-### Any other agent
+That's it. The [`skills` CLI](https://github.com/vercel-labs/skills) detects
+your coding agents and installs the skill into the right folder for each one
+(Claude Code, Codex, Cursor, and more), globally for every project (`-g`).
+Requires Node.js 22.20+.
 
-Point your agent at [`skills/android-play-store-launch/SKILL.md`](skills/android-play-store-launch/SKILL.md)
-and let it load the reference files on demand.
+Variants:
+
+```bash
+# Current project only (drop -g)
+npx skills add sahildobariya28/android-play-store-launch-skill --skill android-play-store-launch -y
+
+# One specific agent
+npx skills add sahildobariya28/android-play-store-launch-skill --skill android-play-store-launch -g -y -a claude-code
+```
+
+Update later with `npx skills update`, remove with
+`npx skills remove android-play-store-launch -g`.
+
+### 🐚 No Node? One-command script
+
+macOS / Linux:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/sahildobariya28/android-play-store-launch-skill/main/scripts/install.sh | bash
+```
+
+Windows (PowerShell):
+
+```powershell
+irm https://raw.githubusercontent.com/sahildobariya28/android-play-store-launch-skill/main/scripts/install.ps1 | iex
+```
+
+Both scripts copy the skill into `~/.agents/skills/` (Codex, Cursor, Gemini
+CLI, Copilot…) and `~/.claude/skills/` (Claude Code). Re-running updates it.
+Options: `--agent claude|codex|cursor|all`, `--project` for project-level
+install — see [`scripts/install.sh`](scripts/install.sh).
+
+### Manual install
+
+Copy [`skills/android-play-store-launch/`](skills/android-play-store-launch/)
+into `~/.claude/skills/` (Claude Code) or `~/.agents/skills/` (Codex, Cursor,
+and most other agents), then restart your agent.
 
 ## 💬 Example prompts
 
@@ -113,6 +137,9 @@ More worked examples: [`examples/prompts.md`](examples/prompts.md)
 │           ├── policy-compliance.md  # Data safety, privacy, permissions
 │           ├── backend-readiness.md  # Ktor / Spring Boot production checks
 │           └── troubleshooting.md    # Rejections & common failures
+├── scripts/
+│   ├── install.sh                    # One-command installer (macOS/Linux)
+│   └── install.ps1                   # One-command installer (Windows)
 ├── examples/
 │   └── prompts.md                    # Copy-paste prompts
 ├── templates/
